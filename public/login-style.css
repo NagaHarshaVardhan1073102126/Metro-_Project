@@ -1,0 +1,172 @@
+/* login-style.css (Full Polished Version - DARK ALERTS) */
+
+/* ================== Full-Screen Background ================== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Consolas', monospace;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #121212;
+  overflow: hidden;
+}
+
+/* Video Background */
+#video-bg {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -100;
+  object-fit: cover;
+  transform: scale(1.15);
+  transform-origin: center;
+  opacity: 0.55;
+  filter: brightness(0.8);
+}
+
+/* Login Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+/* Split Container (Glassmorphism card) */
+.split-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+  max-width: 950px;
+  width: 100%;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  background-color: rgba(25, 25, 25, 0.85);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Login Card */
+.login-card {
+  flex: 1;
+  min-width: 300px;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: #f5f5dc;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.login-card h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  color: #fff;
+}
+
+.login-card p {
+  margin: 0 0 25px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Inputs */
+.input-group { margin-bottom: 20px; text-align: left; }
+.input-group label { display:block; margin-bottom:6px; color: rgba(255,255,255,0.9); font-weight:500; }
+.input-group input {
+  width:100%; padding:12px 15px; border-radius:8px; border:1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.03); color:#fff; font-size:16px; box-sizing:border-box;
+  transition: 0.3s ease;
+}
+.input-group input:focus { outline:none; border-color:#f5f5dc; background: rgba(255,255,255,0.06); }
+
+/* NEW: Forgot Password Link Styling */
+.forgot-password {
+    text-align: right; 
+    margin-top: -10px; 
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    color: rgba(245, 245, 220, 0.7); 
+    text-decoration: none; 
+    font-size: 14px;
+    transition: color 0.2s ease;
+    display: inline-block;
+}
+
+.forgot-password a:hover {
+    color: #f5f5dc; 
+    text-decoration: underline; 
+}
+
+/* Buttons */
+button {
+  width:100%; padding:14px; border:none; border-radius:8px; font-size:16px; font-weight:600;
+  cursor:pointer; transition: all 0.25s; margin-bottom:10px; font-family:'Consolas',monospace;
+}
+#loginBtn { background:#f5f5dc; color:#121212; }
+#loginBtn:hover { background:#e0e0b0; transform:translateY(-2px); }
+#signupBtn { background:transparent; color:#f5f5dc; border:1px solid #f5f5dc; }
+#signupBtn:hover { background: rgba(245,245,220,0.15); transform:translateY(-2px); }
+
+/* Error message */
+.error-message { color:#ff5252; margin-top:20px; text-align:center; font-size:14px; min-height:20px; font-weight:500; }
+
+/* Instructions */
+.instructions-container {
+  flex:1; min-width:320px; color:#f5f5dc; padding:25px 30px; border-left:1px solid rgba(255,255,255,0.08);
+}
+.instructions-container h2 { font-size:26px; margin-top:0; margin-bottom:15px; }
+.instructions-container p { font-size:17px; margin-bottom:25px; color:rgba(255,255,255,0.8); }
+.instruction-block h3 { font-size:19px; margin-bottom:10px; }
+.instruction-block ul { list-style:disc; padding-left:20px; margin:0; }
+.instruction-block li { font-size:15px; margin-bottom:10px; color:#f5f5dc; font-weight:500; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .split-container { flex-direction:column; padding: 20px; }
+  .instructions-container { border-left:none; border-top:1px solid rgba(255,255,255,0.08); padding-top:20px; }
+  .login-card h1 { font-size:26px; }
+}
+
+/* ===== iOS-style Alert System (FULL DARK THEME) ===== */
+.alert-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 10000; animation: fadeIn 220ms ease; backdrop-filter: blur(8px);
+}
+.alert-box {
+    background: rgba(25, 25, 25, 0.9);
+    backdrop-filter: blur(15px);
+    border-radius: 16px; padding: 22px; width: 320px; text-align: center;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.8);
+    border: 1px solid rgba(255,255,255,0.1);
+    animation: popIn 260ms cubic-bezier(.2,.9,.3,1);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.alert-icon { font-size: 44px; margin-bottom: 12px; display: inline-block; line-height: 1; }
+.alert-title { font-size: 18px; font-weight:700; margin-bottom:8px; color:#f5f5dc; }
+.alert-message { font-size:15px; color:#ccc; margin-bottom:18px; line-height: 1.45; }
+.alert-buttons { display:flex; gap:10px; justify-content:center; }
+.alert-button { flex:1; padding:12px 14px; border-radius:12px; font-weight:700; border:none; cursor:pointer; }
+.alert-button.primary { background: linear-gradient(180deg,#007aff,#0061d5); color:#fff; }
+.alert-button.secondary { background: rgba(255,255,255,0.12); color:#007aff; }
+.alert-error .alert-icon { color: #ef4444; }
+.alert-success .alert-icon { color: #10b981; }
+.alert-loading .alert-icon { color: #7c3aed; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes popIn { from { transform: translateY(16px) scale(0.98); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }

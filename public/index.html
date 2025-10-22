@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Metro Navigator</title>
+    <style>
+        body {
+          margin: 0;
+          height: 100vh;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          background: linear-gradient(135deg, #121212, #1e1e1e);
+          color: #f5f5dc;
+          font-family: 'Consolas', monospace;
+        }
+
+        h1 {
+          font-size: 2rem;
+          margin-bottom: 1rem;
+          text-shadow: 0 0 10px #00ffcc;
+        }
+
+        p {
+          font-size: 1rem;
+          margin-bottom: 2rem;
+          color: #aaa;
+        }
+
+        button {
+          background-color: #00ffcc;
+          color: #121212;
+          border: none;
+          padding: 12px 25px;
+          font-size: 1rem;
+          font-weight: bold;
+          border-radius: 12px;
+          cursor: pointer;
+          transition: 0.3s;
+        }
+
+        button:hover {
+          background-color: #00cc99;
+          transform: scale(1.05);
+          box-shadow: 0 0 10px #00ffcc;
+        }
+
+        footer {
+          position: absolute;
+          bottom: 15px;
+          font-size: 0.9rem;
+          color: #666;
+        }
+    </style>
+</head>
+<body>
+<h1>🚇 Welcome to Metro Navigator</h1>
+<p>Your smart route guide for Hyderabad Metro.</p>
+<button onclick="window.location.href='login.html'">Go to map</button>
+
+<footer>© 2025 Metro Navigator | Built with ❤️ by Harsha</footer>
+</body>
+</html>
